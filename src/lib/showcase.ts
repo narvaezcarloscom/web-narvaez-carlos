@@ -141,12 +141,12 @@ export const showcaseSites: ShowcaseSite[] = [
     image: "/sitios/all-mighty-roofing.webp",
   },
   {
-    id: "191-construction",
-    name: "191 Construction",
-    url: "https://191construction.com/",
-    industry: "Concreto industrial",
-    location: "Houston, TX",
-    image: "/sitios/191-construction.webp",
+    id: "vc-remodeling",
+    name: "V & C Construction & Remodeling",
+    url: "https://vcremodelingwa.com/",
+    industry: "Remodelación, pintura y exteriores",
+    location: "Renton, WA",
+    image: "/sitios/vc-remodeling.webp",
   },
   {
     id: "latinus-foods",
