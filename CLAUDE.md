@@ -19,6 +19,10 @@ npm run dev      # Desarrollo → http://localhost:3000
 npm run build    # Build produccion
 npm start        # Servidor produccion
 npm run lint     # ESLint
+
+# Verificacion contra un servidor ya levantado (next start). Pasar la URL base:
+npm run check:jsonld -- http://localhost:3000   # JSON-LD valido y sin @id colgantes
+npm run check:routes -- http://localhost:3000   # Codigos de ruta + destino del switcher EN/ES
 ```
 
 ## Estructura
